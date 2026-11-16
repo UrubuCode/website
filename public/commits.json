@@ -1,6 +1,22 @@
 {
-  "total": 7308,
+  "total": 7310,
   "commits": [
+    {
+      "sha": "b4e06ee82e7ee238b2d7b57fefe76f4bb60f1320",
+      "short": "b4e06ee",
+      "message": "docs: auto-update benchmark table",
+      "author": "github-actions[bot]",
+      "date": "2026-11-16T11:11:13Z",
+      "url": "https://github.com/UrubuCode/rts/commit/b4e06ee82e7ee238b2d7b57fefe76f4bb60f1320"
+    },
+    {
+      "sha": "04107688ff77022a30ae453ac8999b00638c7721",
+      "short": "0410768",
+      "message": "docs: cross-runtime parity 90% + history snapshot 2026-11-16",
+      "author": "github-actions[bot]",
+      "date": "2026-11-16T11:09:36Z",
+      "url": "https://github.com/UrubuCode/rts/commit/04107688ff77022a30ae453ac8999b00638c7721"
+    },
     {
       "sha": "217e0612f094c41fd04c339d4e1c4a5c35bd25a8",
       "short": "217e061",
@@ -144,22 +160,6 @@
       "author": "Drysius",
       "date": "2026-10-18T17:18:34Z",
       "url": "https://github.com/UrubuCode/rts/commit/f0cf3d53a8cc68cf88f2e11bb66f6a49346bab55"
-    },
-    {
-      "sha": "567114a42cfbd40468c0220bb13c3d3173d88062",
-      "short": "567114a",
-      "message": "docs(guides,ui): dated staleness banners + structural path fixes (additive)",
-      "author": "Drysius",
-      "date": "2026-10-18T17:12:35Z",
-      "url": "https://github.com/UrubuCode/rts/commit/567114a42cfbd40468c0220bb13c3d3173d88062"
-    },
-    {
-      "sha": "872ba61ec2206a6469c2c39a23e02112bbc6a4a3",
-      "short": "872ba61",
-      "message": "docs(reference/node): dated verified status — many modules now more complete",
-      "author": "Drysius",
-      "date": "2026-10-18T17:10:11Z",
-      "url": "https://github.com/UrubuCode/rts/commit/872ba61ec2206a6469c2c39a23e02112bbc6a4a3"
     }
   ]
 }
