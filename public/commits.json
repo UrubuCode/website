@@ -1,6 +1,22 @@
 {
-  "total": 7311,
+  "total": 7313,
   "commits": [
+    {
+      "sha": "fa9f548654925fbd02dd3e4dabacf76583ee1774",
+      "short": "fa9f548",
+      "message": "docs: auto-update benchmark table",
+      "author": "github-actions[bot]",
+      "date": "2026-11-30T13:33:26Z",
+      "url": "https://github.com/UrubuCode/rts/commit/fa9f548654925fbd02dd3e4dabacf76583ee1774"
+    },
+    {
+      "sha": "b8a7c23a38e07e7ab9eb9c570e9c13c4f195d34b",
+      "short": "b8a7c23",
+      "message": "docs: cross-runtime parity 90% + history snapshot 2026-11-30",
+      "author": "github-actions[bot]",
+      "date": "2026-11-30T13:32:18Z",
+      "url": "https://github.com/UrubuCode/rts/commit/b8a7c23a38e07e7ab9eb9c570e9c13c4f195d34b"
+    },
     {
       "sha": "63f3908b516e98fbe795c15dafffdd9adc4ea837",
       "short": "63f3908",
@@ -144,22 +160,6 @@
       "author": "Marcos Brendon De Paula",
       "date": "2026-10-18T17:28:55Z",
       "url": "https://github.com/UrubuCode/rts/commit/1405a64a891d21b4909c640df46e32a3ac7e1257"
-    },
-    {
-      "sha": "734abfb3d9fe6c679ccd9bbcf8df4b18fdd7ecc7",
-      "short": "734abfb",
-      "message": "merge: source position on captured stack frames",
-      "author": "Marcos Brendon De Paula",
-      "date": "2026-10-18T17:19:27Z",
-      "url": "https://github.com/UrubuCode/rts/commit/734abfb3d9fe6c679ccd9bbcf8df4b18fdd7ecc7"
-    },
-    {
-      "sha": "4c676bbde9f294e2e92f761c324313bae8ba0ff1",
-      "short": "4c676bb",
-      "message": "merge feat/dom-subgrid-sg1: WhatsApp compiler fixes",
-      "author": "Marcos Brendon De Paula",
-      "date": "2026-10-18T17:19:20Z",
-      "url": "https://github.com/UrubuCode/rts/commit/4c676bbde9f294e2e92f761c324313bae8ba0ff1"
     }
   ]
 }
