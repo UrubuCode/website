@@ -1,6 +1,14 @@
 {
-  "total": 7313,
+  "total": 7314,
   "commits": [
+    {
+      "sha": "148c0d050005b0778b3846b9962d546cc7310a09",
+      "short": "148c0d0",
+      "message": "docs: cross-runtime parity 90% + history snapshot 2026-12-07",
+      "author": "github-actions[bot]",
+      "date": "2026-12-07T12:51:46Z",
+      "url": "https://github.com/UrubuCode/rts/commit/148c0d050005b0778b3846b9962d546cc7310a09"
+    },
     {
       "sha": "fa9f548654925fbd02dd3e4dabacf76583ee1774",
       "short": "fa9f548",
@@ -152,14 +160,6 @@
       "author": "Marcos Brendon De Paula",
       "date": "2026-10-18T17:33:01Z",
       "url": "https://github.com/UrubuCode/rts/commit/73dad287a6c7f84fd93dc5eb5ec27fc36463d572"
-    },
-    {
-      "sha": "1405a64a891d21b4909c640df46e32a3ac7e1257",
-      "short": "1405a64",
-      "message": "Merge remote-tracking branch 'origin/main'",
-      "author": "Marcos Brendon De Paula",
-      "date": "2026-10-18T17:28:55Z",
-      "url": "https://github.com/UrubuCode/rts/commit/1405a64a891d21b4909c640df46e32a3ac7e1257"
     }
   ]
 }
