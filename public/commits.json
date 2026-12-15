@@ -1,6 +1,14 @@
 {
-  "total": 7314,
+  "total": 7315,
   "commits": [
+    {
+      "sha": "988a9106b8d28d2044ae1ec0f39765acb7978f0b",
+      "short": "988a910",
+      "message": "docs: auto-update Node test suite % (52.4%)",
+      "author": "github-actions[bot]",
+      "date": "2026-12-14T18:41:15Z",
+      "url": "https://github.com/UrubuCode/rts/commit/988a9106b8d28d2044ae1ec0f39765acb7978f0b"
+    },
     {
       "sha": "148c0d050005b0778b3846b9962d546cc7310a09",
       "short": "148c0d0",
@@ -152,14 +160,6 @@
       "author": "github-actions[bot]",
       "date": "2026-10-18T18:13:55Z",
       "url": "https://github.com/UrubuCode/rts/commit/c3e77a5c4fe443b896099856150185ffa1f62fba"
-    },
-    {
-      "sha": "73dad287a6c7f84fd93dc5eb5ec27fc36463d572",
-      "short": "73dad28",
-      "message": "fix(ir): ignore the build-time position cursor in write_cache_key",
-      "author": "Marcos Brendon De Paula",
-      "date": "2026-10-18T17:33:01Z",
-      "url": "https://github.com/UrubuCode/rts/commit/73dad287a6c7f84fd93dc5eb5ec27fc36463d572"
     }
   ]
 }
