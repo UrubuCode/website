@@ -1,6 +1,14 @@
 {
-  "total": 7315,
+  "total": 7316,
   "commits": [
+    {
+      "sha": "0888e384e245c94d3b66e966cafc5266e0a7c0a7",
+      "short": "0888e38",
+      "message": "docs: cross-runtime parity 90.1% + history snapshot 2026-12-21",
+      "author": "github-actions[bot]",
+      "date": "2026-12-21T10:23:59Z",
+      "url": "https://github.com/UrubuCode/rts/commit/0888e384e245c94d3b66e966cafc5266e0a7c0a7"
+    },
     {
       "sha": "988a9106b8d28d2044ae1ec0f39765acb7978f0b",
       "short": "988a910",
@@ -152,14 +160,6 @@
       "author": "github-actions[bot]",
       "date": "2026-10-18T18:14:50Z",
       "url": "https://github.com/UrubuCode/rts/commit/733a1cf2dc24a8df34acd6f554e81a4253fb2fc2"
-    },
-    {
-      "sha": "c3e77a5c4fe443b896099856150185ffa1f62fba",
-      "short": "c3e77a5",
-      "message": "docs: auto-update cross-runtime parity badge (90%)",
-      "author": "github-actions[bot]",
-      "date": "2026-10-18T18:13:55Z",
-      "url": "https://github.com/UrubuCode/rts/commit/c3e77a5c4fe443b896099856150185ffa1f62fba"
     }
   ]
 }
