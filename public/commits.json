@@ -1,6 +1,14 @@
 {
-  "total": 7316,
+  "total": 7317,
   "commits": [
+    {
+      "sha": "c02295624c899f588e52bd4f7b9427801c1189f8",
+      "short": "c022956",
+      "message": "docs: cross-runtime parity 90.1% + history snapshot 2026-12-28",
+      "author": "github-actions[bot]",
+      "date": "2026-12-28T11:33:12Z",
+      "url": "https://github.com/UrubuCode/rts/commit/c02295624c899f588e52bd4f7b9427801c1189f8"
+    },
     {
       "sha": "0888e384e245c94d3b66e966cafc5266e0a7c0a7",
       "short": "0888e38",
@@ -152,14 +160,6 @@
       "author": "github-actions[bot]",
       "date": "2026-10-18T18:25:41Z",
       "url": "https://github.com/UrubuCode/rts/commit/0b623eb34a252e44601c738f3bd32bc6b598c90f"
-    },
-    {
-      "sha": "733a1cf2dc24a8df34acd6f554e81a4253fb2fc2",
-      "short": "733a1cf",
-      "message": "docs: auto-update CSS/DOM parity badge (99.9%)",
-      "author": "github-actions[bot]",
-      "date": "2026-10-18T18:14:50Z",
-      "url": "https://github.com/UrubuCode/rts/commit/733a1cf2dc24a8df34acd6f554e81a4253fb2fc2"
     }
   ]
 }
